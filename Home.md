@@ -1,4 +1,4 @@
-Installation
+Installation:
 
 Vencord:
     Download 'HollowDiscord.theme.css' from the Main branch
@@ -7,7 +7,7 @@ Vencord:
     Place inside Vencord's 'Themes' folder 
     Enjoy!
 
-BetterDiscord (warning, potentially UNSTABLE)
+BetterDiscord: (warning, potentially UNSTABLE)
     Download 'HollowDiscord.theme.css' from the BetterDiscord branch
     Open Discord with Betterdiscord
     Navigate to settings, to the 'Themes' section
